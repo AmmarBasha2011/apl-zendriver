@@ -1,20 +1,20 @@
 {
-  "name": "zendriver",
-  "package": "zendriver",
-  "version": "1.0.0",
-  "title": "مكتبة zendriver — مكتبة zendriver للغة APL للغة APL",
-  "description": "مكتبة zendriver للغة APL. كلمات عربية للغة APL تلف حزمة zendriver.",
-  "entry": "zendriver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zendriver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zendriver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zendriver"
+ "name": "zendriver",
+ "package": "zendriver",
+ "version": "1.0.0",
+ "title": "مكتبة zendriver للغة APL",
+ "description": "مكتبة zendriver للغة APL. كلمات عربية للغة APL تلف حزمة zendriver.",
+ "entry": "zendriver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zendriver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zendriver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zendriver"
 }
