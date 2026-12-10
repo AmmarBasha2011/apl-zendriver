@@ -3,7 +3,7 @@
  "package": "zendriver",
  "version": "1.0.0",
  "title": "مكتبة zendriver للغة APL",
- "description": "مكتبة zendriver للغة APL. كلمات عربية للغة APL تلف حزمة zendriver.",
+ "description": "أتمتة المتصفح وجمع البيانات بسرعة بأسماء عربية: الجلسات والتحكّم.",
  "entry": "zendriver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
